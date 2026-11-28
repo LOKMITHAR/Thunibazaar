@@ -1,0 +1,119 @@
+@import './tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    line-height: 1.55;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+    line-height: 1.15;
+  }
+}
+
+@layer components {
+  .tb-container {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .tb-card {
+    background-color: var(--bg-surface);
+    border: 1.5px solid var(--border-strong);
+    border-radius: var(--radius-card);
+  }
+
+  .tb-card-subtle {
+    background-color: var(--bg-surface);
+    border: 1.5px solid var(--border-subtle);
+    border-radius: var(--radius-card);
+  }
+
+  .tb-btn-primary {
+    background-color: var(--btn-primary-bg);
+    color: var(--btn-primary-text);
+    border: 1.5px solid var(--border-strong);
+    border-radius: var(--radius-btn);
+    box-shadow: var(--shadow-tactile-sm);
+    @apply inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-semibold transition-all duration-150 hover:translate-x-[1px] hover:translate-y-[1px] active:translate-x-[2px] active:translate-y-[2px] focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-45;
+  }
+
+  .tb-btn-primary:hover {
+    background-color: var(--btn-primary-hover);
+    box-shadow: 1px 1px 0px var(--border-strong);
+  }
+
+  .tb-btn-secondary {
+    background-color: var(--btn-secondary-bg);
+    color: var(--btn-secondary-text);
+    border: 1.5px solid var(--border-strong);
+    border-radius: var(--radius-btn);
+    box-shadow: var(--shadow-tactile-sm);
+    @apply inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-semibold transition-all duration-150 hover:bg-bgSecondary hover:translate-x-[1px] hover:translate-y-[1px] active:translate-x-[2px] active:translate-y-[2px] focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-45;
+  }
+
+  .tb-btn-accent {
+    background-color: var(--btn-accent-bg);
+    color: var(--btn-accent-text);
+    border: 1.5px solid var(--border-strong);
+    border-radius: var(--radius-btn);
+    box-shadow: var(--shadow-tactile-sm);
+    @apply inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-semibold transition-all duration-150 hover:translate-x-[1px] hover:translate-y-[1px] active:translate-x-[2px] active:translate-y-[2px] focus:outline-none focus-visible:ring-2 focus-visible:ring-textPrimary focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-45;
+  }
+
+  .tb-btn-accent:hover {
+    background-color: var(--accent-hover);
+    box-shadow: 1px 1px 0px var(--border-strong);
+  }
+
+  .tb-input {
+    background-color: var(--bg-surface);
+    border: 1.5px solid var(--border-strong);
+    border-radius: var(--radius-input);
+    color: var(--text-primary);
+    @apply w-full px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-accent;
+  }
+
+  .tb-input::placeholder {
+    color: var(--text-muted);
+  }
+
+  .tb-badge {
+    border: 1.5px solid var(--border-strong);
+    border-radius: var(--radius-pill);
+    @apply inline-flex items-center gap-1.5 px-3 py-1 text-xs font-semibold uppercase tracking-wider;
+  }
+}
+
+/* Custom scrollbar for studio panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b7b3a8;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8c887e;
+}

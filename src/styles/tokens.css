@@ -1,0 +1,49 @@
+:root {
+  /* Palette: Light, Modern, Slightly High-Contrast, Mildly Brutalist */
+  --bg-primary: #F7F6F2;
+  --bg-secondary: #ECEAE3;
+  --bg-surface: #FFFFFF;
+  --bg-dark: #111111;
+
+  --text-primary: #111111;
+  --text-secondary: #4D4D4A;
+  --text-muted: #767670;
+  --text-inverse: #F7F6F2;
+
+  /* Signature Studio Accent (Burnt Vermilion) */
+  --accent: #D94826;
+  --accent-hover: #BC3A1B;
+  --accent-soft: #FCECE7;
+
+  /* Borders & Contrast */
+  --border-strong: #111111;
+  --border-subtle: #D5D2C8;
+
+  /* Buttons */
+  --btn-primary-bg: #111111;
+  --btn-primary-text: #F7F6F2;
+  --btn-primary-hover: #292929;
+  --btn-secondary-bg: #FFFFFF;
+  --btn-secondary-text: #111111;
+  --btn-accent-bg: #D94826;
+  --btn-accent-text: #FFFFFF;
+
+  /* Radii: Rounded UI + Mild Brutalist Structure */
+  --radius-card: 16px;
+  --radius-input: 12px;
+  --radius-btn: 12px;
+  --radius-pill: 9999px;
+
+  /* Spacing Scale */
+  --space-section: 4.5rem;
+  --space-container: 1.25rem;
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Subtle Tactile Brutalist Offset (kept clean and restrained) */
+  --shadow-tactile: 3px 3px 0px #111111;
+  --shadow-tactile-sm: 2px 2px 0px #111111;
+}
